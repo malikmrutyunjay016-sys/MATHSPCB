@@ -21,6 +21,8 @@ import {
   Calendar,
   Sparkles,
   X,
+  Upload,
+  ExternalLink,
 } from 'lucide-react';
 import { Student } from '../types';
 import { useAuth } from '../context/AuthContext';
@@ -249,6 +251,17 @@ export const StudentsPage: React.FC<StudentsPageProps> = ({
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <a
+              href="https://assignment-vert-six-66.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl text-xs uppercase tracking-wider flex items-center gap-2 shadow-md transition cursor-pointer"
+            >
+              <Upload className="w-4 h-4" />
+              <span>Assignment Submission</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+
             {onOpenLoginModal && (
               <button
                 onClick={onOpenLoginModal}
